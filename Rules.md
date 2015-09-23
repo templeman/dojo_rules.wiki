@@ -1,1 +1,1 @@
-Here we'll provide some recommended rules for your new dojo.
+Here we will provide some recommended rules for your new dojo.
